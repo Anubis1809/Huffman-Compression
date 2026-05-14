@@ -1,0 +1,11 @@
+# Ignore build outputs
+*.exe
+*.out
+
+# Ignore compressed/decompressed files
+compressed.txt
+decompressed.txt
+
+# Ignore temporary files
+*.log
+*.tmp
